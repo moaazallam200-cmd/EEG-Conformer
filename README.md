@@ -27,8 +27,3 @@ This repository implements the complete post-architecture **optimization, calibr
 
 ![Optimization & Robustness Results](screenshots/02_results_visual.png)
 
-
-└── screenshots/
-    ├── 01_title_card.png
-    └── 02_results_visual.png
-```
