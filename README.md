@@ -27,13 +27,7 @@ This repository implements the complete post-architecture **optimization, calibr
 
 ![Optimization & Robustness Results](screenshots/02_results_visual.png)
 
-## Repository Structure
-```
-01-eeg-conformer-optimization/
-├── eeg_conformer_gen2_optimization.ipynb   # Cleaned, documented Colab notebook
-├── README.md
-├── requirements.txt
-├── FREELANCE_DESCRIPTION.md
+
 └── screenshots/
     ├── 01_title_card.png
     └── 02_results_visual.png
